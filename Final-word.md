@@ -1,0 +1,1 @@
+The code is not fully functional but sending to an compatible BT-device aswell as a working homepage. The STM card is working but since the BT connection hasn't successfully been tested we can't assure that it is working.
