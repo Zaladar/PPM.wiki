@@ -1,4 +1,0 @@
-**Welcome to the PPM wiki!**
-
-A short foreword, This is a school project where the idea is to connect to a screen wirelessly and display a message. We decided to utilise Bluetooth as our communication medium and were handed a Raspberry Pi 3 as well as a HC06 BT_module for an STM32 card. 
-We did not succeed in setting up the connection to the STM32 card but could send files to other BT recievers via obex. We had two cards to try, a STM32 discovery aswell as a STM32F303 neither which worked. A working homepage to send a text form the PI to the BT-module have been established. The homepage has login features as well as what currently displayed on the screen. 
